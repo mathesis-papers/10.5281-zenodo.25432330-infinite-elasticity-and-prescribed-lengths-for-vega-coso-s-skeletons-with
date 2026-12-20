@@ -5,13 +5,15 @@
 We answer Vega Coso’s open question (arXiv:2610.23684v2, §7, item 3, p. 33) negatively by realizing every nonempty finite multiset of integers at least two as the factorization lengths of a skeleton with one fixed point. Thus the elasticity is infinite. Each factorization up to order contributes one entry. We encode the facets of a simplicial complex by the signs of Laurent coefficients and obtain witnesses with integer exponents. For item 4 we also determine the length sets of all powers of a single two-site orbit.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25432331](https://doi.org/10.5281/zenodo.25432331)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25432330](https://doi.org/10.5281/zenodo.25432330)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [vega-coso-2026-fixed-one-elasticity](https://mathesis-omega-research.apps.chrono-ai.fun/papers/vega-coso-2026-fixed-one-elasticity?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Infinite elasticity and prescribed lengths for Vega Coso's skeletons with one fixed point. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/vega-coso-2026-fixed-one-elasticity?version=1
+Haobo Ma, Wenlin Zhang (2026). Infinite elasticity and prescribed lengths for Vega Coso's skeletons with one fixed point. Mathesis, version 1. https://doi.org/10.5281/zenodo.25432331
 
 ## Statement progress
 
