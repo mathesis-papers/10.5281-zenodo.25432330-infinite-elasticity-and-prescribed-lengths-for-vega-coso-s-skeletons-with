@@ -1,0 +1,152 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:vega-coso-2026-fixed-one-elasticity:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Factorization/VegaCoso/Elasticity.lean"
+      },
+      "lineage": "collected:vega-coso-2026-fixed-one-elasticity:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "vega-coso-2026-fixed-one-elasticity",
+      "scope": "in_scope",
+      "statement": "Given integers $\\ell_1,\\ldots,\\ell_r\\ge2$ with $r\\ge1$, there is an\nelement of $M$ with integer exponents having exactly $r$ atomic\nfactorizations up to order, of lengths $\\ell_1,\\ldots,\\ell_r$.\nThis holds also in the full reduced monoid.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Infinite elasticity and prescribed lengths for Vega Coso's skeletons with one fixed point",
+      "toolchain": null,
+      "version": 1,
+      "work": "vega-coso-2026-fixed-one-elasticity"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:vega-coso-2026-fixed-one-elasticity:1:s2",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Factorization/VegaCoso/Elasticity.lean"
+      },
+      "lineage": "collected:vega-coso-2026-fixed-one-elasticity:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "vega-coso-2026-fixed-one-elasticity",
+      "scope": "in_scope",
+      "statement": "For each such $K$ there are distinct atoms $B_i$ in $M$ and an element\n$E$ of $M$, all with integer exponents, whose atomic factorizations up\nto order are precisely\n\\[\n E=C_F\\prod_{i\\in F}B_i\\qquad(F\\text{ a facet of }K).\n\\]\nThe $C_F$ are distinct atoms different from every $B_i$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Infinite elasticity and prescribed lengths for Vega Coso's skeletons with one fixed point",
+      "toolchain": null,
+      "version": 1,
+      "work": "vega-coso-2026-fixed-one-elasticity"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:vega-coso-2026-fixed-one-elasticity:1:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Factorization/VegaCoso/Elasticity.lean"
+      },
+      "lineage": "collected:vega-coso-2026-fixed-one-elasticity:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "vega-coso-2026-fixed-one-elasticity",
+      "scope": "in_scope",
+      "statement": "In either monoid every rational elasticity at least one occurs, and\nthe set of distances is the set of positive integers.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Infinite elasticity and prescribed lengths for Vega Coso's skeletons with one fixed point",
+      "toolchain": null,
+      "version": 1,
+      "work": "vega-coso-2026-fixed-one-elasticity"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:vega-coso-2026-fixed-one-elasticity:1:s4",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Factorization/VegaCoso/Elasticity.lean"
+      },
+      "lineage": "collected:vega-coso-2026-fixed-one-elasticity:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "vega-coso-2026-fixed-one-elasticity",
+      "scope": "in_scope",
+      "statement": "Let $A=O(s)$. We have $\\mathsf L(A)=\\{1\\}$ and, for $n\\ge2$,\n\\[\n \\mathsf L(A^n)=\n \\begin{cases}\n \\{3,\\ldots,n\\} & s>0,\\ n\\ge4\\text{ even},\\\\\n \\{2,\\ldots,n\\} & \\text{otherwise}.\n \\end{cases}\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Infinite elasticity and prescribed lengths for Vega Coso's skeletons with one fixed point",
+      "toolchain": null,
+      "version": 1,
+      "work": "vega-coso-2026-fixed-one-elasticity"
+    }
+  ]
+}

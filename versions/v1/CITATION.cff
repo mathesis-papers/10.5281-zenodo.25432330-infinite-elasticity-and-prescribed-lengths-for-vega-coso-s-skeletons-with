@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Infinite elasticity and prescribed lengths for Vega Coso's skeletons with one fixed point"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-19"
+version: "1"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/vega-coso-2026-fixed-one-elasticity?version=1"
+license: "CC-BY-4.0"

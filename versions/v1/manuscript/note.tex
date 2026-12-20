@@ -1,0 +1,265 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Infinite elasticity and prescribed lengths for Vega Coso's skeletons with one fixed point},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Factorization of spectral duality skeletons; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Infinite elasticity and prescribed lengths for\\ Vega Coso's skeletons with one fixed point}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer Vega Coso's open question (arXiv:2610.23684v2, \S7, item~3,
+p.~33) negatively by realizing every nonempty finite multiset of integers
+at least two as the factorization lengths of a skeleton with one fixed
+point. Thus the elasticity is infinite. Each factorization up to order
+contributes one entry. We encode the facets of a simplicial complex by
+the signs of Laurent coefficients and obtain witnesses with integer
+exponents. For item~4 we also determine the length sets of all powers
+of a single two-site orbit.
+\end{abstract}
+
+\section{One fixed point}
+
+\emph{Is its elasticity finite?} Vega Coso poses this question for the
+submonoid with one fixed point \cite[\S7, item~3]{V}. We prove that one
+may prescribe all the lengths, including their multiplicities. For
+example, there is an element with exactly three factorizations up to
+order, two of length two and one of length five.
+
+By \cite[Definition~2.4, Theorem~2.6 and Remark~2.7]{V}, the full
+reduced monoid of nonempty skeletons consists of pairs $(P,f)$ with
+\[
+ P=\sum_{s\in\mathbb R}c_s x^s,\qquad
+ c_s=c_{-s}\in\mathbb Z_{\ge0},\qquad
+ 0\le f\le c_0,\qquad f\equiv c_0\pmod 2 .
+\]
+The sum is finite and nonzero, $f$ counts fixed points and $P(1)$
+counts sites. Multiply componentwise using $x^s x^t=x^{s+t}$.
+The identity $(1,1)$ is the unique element of size one and the only
+unit. An atom is a nonunit with no splitting into two nonunits. Each
+split decreases size on both sides, so every nonunit factors into atoms.
+A product of $\ell$ nonunits has size at least $2^\ell$.
+
+All divisors of an element with $f=1$ have $f=1$. As $P(1)\equiv c_0$
+modulo two, dropping $f$ identifies this submonoid $M$ with the sums
+of odd size \cite[Proposition~4.21]{V}. In particular each has a positive
+constant coefficient. Write $\mathsf L(E)$ for the set of lengths of
+atomic factorizations of a nonunit $E$. Its elasticity is
+$\max\mathsf L(E)/\min\mathsf L(E)$. The monoid's elasticity is the
+supremum over nonunits.
+
+\begin{theorem}\label{lengths}
+Given integers $\ell_1,\ldots,\ell_r\ge2$ with $r\ge1$, there is an
+element of $M$ with integer exponents having exactly $r$ atomic
+factorizations up to order, of lengths $\ell_1,\ldots,\ell_r$.
+This holds also in the full reduced monoid.
+\end{theorem}
+
+\section{Encoding the possible factors}
+
+Vega Coso obtained $\{2,3\}$ in $M$ \cite[Theorem~4.22]{V}. For ordinary
+nonnegative polynomials, Gotti and Polo \cite[Proposition~6.8, p.~17]{GP}
+use two ways to absorb a signed quadratic. In the ring of integer-valued
+polynomials, Frisch \cite[Theorem~9, pp.~7--9]{F} prescribes lengths
+with multiplicity by arranging which factors together cover residue
+classes. We give each constraint a separate Laurent coefficient.
+This lets us prescribe which factors can occur together.
+
+Let $I=\{1,\ldots,n\}$ with $n\ge1$. A simplicial complex $K$ on $I$
+is a family of subsets containing all singletons and closed under
+taking subsets. Its maximal members are its facets.
+
+\begin{theorem}\label{facets}
+For each such $K$ there are distinct atoms $B_i$ in $M$ and an element
+$E$ of $M$, all with integer exponents, whose atomic factorizations up
+to order are precisely
+\[
+ E=C_F\prod_{i\in F}B_i\qquad(F\text{ a facet of }K).
+\]
+The $C_F$ are distinct atoms different from every $B_i$.
+\end{theorem}
+
+\begin{proof}
+First work in the Laurent ring over $\mathbb Z$ in independent variables
+$X_1,\ldots,X_n,Z,U$. Call a polynomial admissible if it is invariant
+under simultaneous inversion, has nonnegative coefficients and takes
+an odd value at all ones. Put
+\[
+ B_i=1+X_i+X_i^{-1},\qquad B_S=\prod_{i\in S}B_i
+ \quad(S\subseteq I),\qquad B_\varnothing=1 .
+\]
+List the minimal subsets outside $K$ as $D_1,\ldots,D_m$. Define
+\[
+ H_j=-1+\sum_{i\in D_j}(X_i+X_i^{-1}),\quad
+ G=1+\sum_{j=1}^m(Z^j+Z^{-j})H_j,\quad W=U+U^{-1}+G .
+\]
+All these polynomials are invariant under inversion. Both $W$ and
+the $B_i$ have odd value at all ones. We claim
+\[
+ WB_S\text{ is admissible}\quad\Longleftrightarrow\quad I\setminus S\in K .
+ \tag{1}
+\]
+Indeed, the coefficients at $Z^{\pm j}$ require $H_j B_S$ to be
+nonnegative. If $S$ misses $D_j$, its constant coefficient is $-1$.
+If $i\in S\cap D_j$, use
+\[
+ (X_i+X_i^{-1}-1)B_i=1+X_i^2+X_i^{-2}.
+\]
+All remaining terms contribute nonnegatively. Thus $S$ must meet
+every minimal nonface, which is exactly (1).
+
+\paragraph{Prime factors.}
+The Laurent ring is factorial by localization. Each $B_i$ is prime
+by irreducibility of $X_i^2+X_i+1$ over $\mathbb Q$ and Gauss's lemma.
+To see that $W$ is prime, consider $UW=U^2+GU+1$ over the Laurent
+ring in the other variables. A proper factorization would be into
+monic linear factors after rescaling by units. Their constant terms
+would be inverse units, so $G$ would be a Laurent monomial with sign
+plus its inverse. Such a sum has constant coefficient $0$ or $\pm2$,
+whereas $G$ has constant coefficient one. Localization at $U$ preserves
+this prime since the constant term of the quadratic is one.
+The primes are pairwise nonassociate by their widths in the variables.
+
+Set $E=WB_I$, admissible by (1). Every divisor in an admissible
+splitting is a subproduct of the displayed primes. Indeed, a Laurent
+unit can only change sign or translate the support. Inversion symmetry
+precludes a nonzero translation of a finite symmetric support, and
+positive evaluation precludes the negative sign. Each factorization
+therefore has just one atom containing $W$. The other atoms are
+individual $B_i$. By (1), $WB_{I\setminus F}$ is admissible for every
+face $F$, and it splits further precisely when $F$ can be enlarged.
+A split removes a nonempty set of $B_i$ from the factor containing
+$W$, and any enlargement gives such a split. Thus the atoms containing
+$W$ are exactly $C_F=WB_{I\setminus F}$ for facets $F$.
+
+\paragraph{One variable.}
+Write $d=\max(2,m)$ and $b=4d+1$. In the order $X_1,\ldots,X_n,Z,U$,
+replace variable number $i$ by $x^{b^{i-1}}$. The exponent map
+$\lambda(v)=\sum_i v_i b^{i-1}$ is injective on the box $[-2d,2d]^{n+2}$
+of integer vectors. Indeed, equality gives equal first coordinates
+modulo $b$, hence equal first coordinates since $4d<b$. Subtract and
+divide by $b$ repeatedly. All subproducts above have support in
+$[-d,d]^{n+2}$, so this substitution preserves their coefficients.
+
+In any splitting of the image of $E$ in $M$, each factor's support
+lies in the support of that image, since its partner has positive
+constant term. Even a factor initially allowed real exponents therefore
+lifts uniquely to the smaller box. This lift preserves symmetry, size
+and nonnegativity. Products of two lifts lie in the doubled box, so
+injectivity there forces their product to be $E$. The same argument
+applies to every further split of a divisor, since its support is
+again contained in that of $E$. Thus splitting and recombination give
+exactly the same factorizations in both descriptions.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{lengths}]
+Take disjoint sets of sizes $\ell_1-1,\ldots,\ell_r-1$ as the facets
+and include all their subsets. Theorem~\ref{facets} gives one
+factorization of length $1+|F|$ per facet. Divisor closure gives the
+full-monoid assertion.
+\end{proof}
+
+\begin{corollary}
+In either monoid every rational elasticity at least one occurs, and
+the set of distances is the set of positive integers.
+\end{corollary}
+\begin{proof}
+Use the list $(2u,2v)$ for positive integers $u\le v$ to obtain $v/u$.
+A distance is a gap between consecutive lengths. The list $(2,2+d)$
+gives distance $d$ for every integer $d\ge1$, and a noninterval
+for $d>1$.
+\end{proof}
+
+\section{Powers of one orbit}
+
+Write $O(s)=(x^s+x^{-s},0)$ for $s\ge0$. In the full monoid, the
+following includes the question about $s=t/2>0$ and $n=2j+1$
+in \cite[\S7, item~4, p.~33]{V}.
+
+\begin{proposition}
+Let $A=O(s)$. We have $\mathsf L(A)=\{1\}$ and, for $n\ge2$,
+\[
+ \mathsf L(A^n)=
+ \begin{cases}
+ \{3,\ldots,n\} & s>0,\ n\ge4\text{ even},\\
+ \{2,\ldots,n\} & \text{otherwise}.
+ \end{cases}
+\]
+\end{proposition}
+
+\begin{proof}
+Size gives atomhood of $A$ and upper bound $n$. For $n\ge2$ the power
+is reducible. Put $z=x^s+x^{-s}$. As in \cite[Lemma~4.17 and
+Theorem~4.18]{V}, every admissible $(z^k,2)$ is an atom. In any split
+one factor has fixed count one and hence odd size dividing $2^k$,
+so is the unit. If $s=0$, this works for all $1\le k<n$ and
+$(z^k,2)A^{n-k}=A^n$ gives every required length.
+
+Let $s>0$. For $i\ge1$, the central coefficient of $z^{2i}$ is
+$\binom{2i}{i}=2\binom{2i-1}{i-1}$, so $Y_i=(z^{2i},2)$ is admissible.
+Keeping at least one $A$ makes the fixed count zero. Thus
+\[
+ A^n=Y_iA^{n-2i}\quad(2i<n),\qquad
+ A^n=Y_iY_1A^{n-2i-2}\quad(2i+2<n).
+\]
+The first lengths are $n-1,n-3,\ldots$ down to $2$ or $3$, the
+second $n-2,n-4,\ldots$ down to $3$ or $4$, taking only terms in
+range. Together with $n$ these give the stated intervals.
+
+Suppose $n\ge4$ is even and two atoms suffice. One must have fixed
+count zero. To identify their profiles $P,Q$, observe that each
+support lies in a coset of $2s\mathbb Z$: adding one fixed exponent of
+the other factor places it in the support of $z^n$. Shift each minimum
+to zero and put $w=x^{2s}$. Since minima add, the resulting polynomials
+in $\mathbb Z[w]$ multiply to $(1+w)^n$. They are powers of $1+w$
+by unique factorization and positivity. Symmetry centres them uniquely,
+giving $P=z^k$, $Q=z^{n-k}$ with $0<k<n$. The zero-count atom must
+be $A$, since $(z^k,0)=A^k$. Its partner has odd exponent $n-1$,
+hence no central term and fixed count zero. It is $A^{n-1}$, a
+contradiction.
+\end{proof}
+
+\paragraph{Formal scope.}
+The Lean theorem
+\href{https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Factorization/VegaCoso/Elasticity.lean}{\texttt{VegaCoso.two\_atomic\_factorizations\_real}}
+gives for each real $R$ an odd-size symmetric sum with two atomic
+factorizations of lengths $2$ and $L>2R$. By
+\cite[Proposition~4.21]{V} this yields elasticity at least $L/2>R$
+in $M$. The exact factorizations, distances and orbit intervals have
+written proofs above.
+
+\begin{thebibliography}{9}
+\bibitem{F} S. Frisch, \emph{A construction of integer-valued polynomials
+with prescribed sets of lengths of factorizations},
+\href{https://arxiv.org/pdf/1112.5753v3}{arXiv:1112.5753v3} (2013).
+\bibitem{GP} F. Gotti and H. Polo,
+\emph{On the arithmetic of polynomial semidomains},
+Forum Math. \textbf{35} (2023), 1179--1197.
+\href{https://doi.org/10.1515/forum-2022-0091}{doi:10.1515/forum-2022-0091}.
+\href{https://arxiv.org/pdf/2203.11478v2}{arXiv:2203.11478v2}.
+\bibitem{V} J. A. Vega Coso,
+\emph{The semiring of spectral duality skeletons: cancellation, characters and factorization}
+(2026). \href{https://arxiv.org/pdf/2610.23684v2}{arXiv:2610.23684v2}.
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
